@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dopcomp - Service Laptop & Komputer</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+body {font-family:'Segoe UI', Arial, sans-serif; margin:0; padding:0; background:#f0f2f5;}
+
+/* Header */
+header {background: linear-gradient(90deg,#0077cc,#00aaff); display:flex; justify-content:space-between; align-items:center; padding:15px 30px; color:white;}
+header img {height:60px;}
+header h1 {font-size:20px; margin:0;}
+
+/* Banner */
+.banner {width:100%; display:block; border-radius:0; margin-bottom:20px;}
+
+/* Section Konsultasi */
+.konsultasi {text-align:center; padding:20px; background:#f0f0f0; margin-bottom:30px;}
+.konsultasi a {display:inline-block; margin-top:10px; background:#25D366; color:white; padding:10px 20px; border-radius:5px; text-decoration:none; font-weight:bold;}
+
+/* Grid Layanan */
+.services-grid {display:grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap:30px; margin-bottom:40px;}
+.card {background:white; padding:20px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.2); text-align:center; transition: transform 0.3s;}
+.card:hover {transform: translateY(-5px);}
+.card img {height:50px; margin-bottom:10px;}
+
+/* Collapsible */
+.collapsible {background:#0077cc; color:white; cursor:pointer; padding:10px; border:none; border-radius:5px; width:100%; font-size:16px; margin-top:10px;}
+.active, .collapsible:hover {background:#005fa3;}
+.content {padding:10px; display:none; overflow:hidden; background:#f1f1f1; border-radius:0 0 5px 5px; text-align:left;}
+
+/* Form Kontak */
+.form-card {background:white; padding:20px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.2); margin-bottom:20px;}
+.form-group {margin-bottom:15px;}
+input, textarea {width:100%; padding:10px; border-radius:5px; border:1px solid #ccc;}
+button.submit-btn {background:#0077cc; color:white; padding:10px 20px; border:none; border-radius:5px; cursor:pointer;}
+button.submit-btn:hover {background:#005fa3;}
+
+/* Footer */
+.footer-msg {text-align:center; margin:30px 0; font-size:16px; color:#333;}
+
+/* WhatsApp floating */
+.whatsapp-float {position: fixed; bottom:20px; right:20px; background:#25D366; color:white; border-radius:50%; width:60px; height:60px; text-align:center; font-size:30px; line-height:60px; box-shadow:0 3px 8px rgba(0,0,0,0.3); z-index:100;}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="https://i.imgur.com/UNNgZm4.png" alt="Logo Dopcomp">
+    <h1>Service Laptop & Komputer</h1>
+</header>
+
+<section>
+    <img src="https://i.imgur.com/H9YHCYG.png" alt="Banner Dopcomp" class="banner">
+</section>
+
+<!-- Section Konsultasi -->
+<section class="konsultasi">
+    <p>Bisa konsultasi, tanya-tanya seputar laptop, software, atau aplikasi teknik sipil.</p>
+    <a href="https://wa.me/085156850493" target="_blank">Konsultasi Sekarang</a>
+</section>
+
+<!-- Section Keterangan Layanan -->
+<section style="text-align:center; margin-bottom:20px;">
+    <h2>Layanan & Harga</h2>
+    <p>Semua layanan kami ramah di kantong, mulai dari instal software hingga service hardware.</p>
+</section>
+
+<!-- Grid Layanan -->
+<div class="services-grid">
+
+    <div class="card">
+        <img src="https://i.imgur.com/yNOBEPj.png" alt="Windows 10 Lite">
+        <h3>Windows 10 Lite</h3>
+        <button class="collapsible">Lihat Harga & Detail</button>
+        <div class="content">
+            <p>Harga: Rp50.000</p>
+            <ul>
+                <li>Free 3 aplikasi bebas</li>
+                <li>Optimasi sistem ringan & cepat</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://i.imgur.com/FWphobA.jpeg" alt="Windows 11 Lite">
+        <h3>Windows 11 Lite</h3>
+        <button class="collapsible">Lihat Harga & Detail</button>
+        <div class="content">
+            <p>Harga: Rp60.000</p>
+            <ul>
+                <li>Free 3 aplikasi bebas</li>
+                <li>Optimasi sistem ringan & cepat</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="card">
+        <img src="https://i.imgur.com/yNOBEPj.png" alt="Windows 10">
+        <h3>Windows 10</h3>
+        <button class="collapsible">Lihat Harga & Detail</button>
+        <div class="content">
+            <p>Harga: Rp70.000</p>
+            <ul>
+                <li>Free 3 aplikasi bebas</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="card">
+        <img src="https://i.imgur.com/FWphobA.jpeg" alt="Windows 11">
+        <h3>Windows 11</h3>
+        <button class="collapsible">Lihat Harga & Detail</button>
+        <div class="content">
+            <p>Harga: Rp100.000</p>
+            <ul>
+                <li>Free 3 aplikasi bebas</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="card">
+        <img src="https://i.imgur.com/MvLf8UH.jpeg" alt="Jasa Instal Aplikasi">
+        <h3>Jasa Service</h3>
+        <button class="collapsible">Lihat Harga & Detail</button>
+        <div class="content">
+            <p>Sotfware & Hardware</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://i.imgur.com/zW7cWsh.jpeg" alt="Paket Teknik Sipil">
+        <h3>Paket Aplikasi Teknik Sipil</h3>
+        <button class="collapsible">Lihat Detail</button>
+        <div class="content">
+            <p>Harga: Rp20.000 include:</p>
+            <ul>
+                <li><img src="https://i.imgur.com/rqIE21g.png" alt="Autocad"> Autocad</li>
+                <li><img src="https://i.imgur.com/QkBnJYA.jpeg" alt="Sketchup"> Sketchup</li>
+                <li><img src="https://i.imgur.com/2fu0zIh.png" alt="Etabs"> Etabs</li>
+                <li><img src="https://i.imgur.com/3w2rT5U.png" alt="Global Mapper"> Global Mapper</li>
+                <li><img src="https://i.imgur.com/QYwInmg.png" alt="Google Earth"> Google Earth</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<!-- Form Kontak -->
+<div class="form-card">
+    <h2>Kirim Pesan</h2>
+    <form id="contact-form">
+        <div class="form-group"><input type="text" name="user_name" placeholder="Nama" required></div>
+        <div class="form-group"><input type="email" name="user_email" placeholder="Email" required></div>
+        <div class="form-group"><textarea name="message" placeholder="Pesan" required></textarea></div>
+        <button type="submit" class="submit-btn">Kirim</button>
+    </form>
+</div>
+
+<!-- Footer -->
+<div class="footer-msg">
+    Terima Kasih Telah Mengunjungi Web Toko Kami
+</div>
+
+<!-- WhatsApp Floating -->
+<a href="https://wa.me/085156850493" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+(function(){ emailjs.init("746ff9HrDoFi5qg7x"); })(); // Public Key Reza
+
+const form = document.getElementById('contact-form');
+form.addEventListener('submit', function(e){
+    e.preventDefault();
+    emailjs.sendForm('service_plt1m0q', 'dopeng2003', this)
+        .then(() => { alert('Pesan berhasil dikirim!'); form.reset(); },
+              (err) => { alert('Gagal mengirim pesan. Coba lagi.'); console.log(err); });
+});
+
+const coll = document.getElementsByClassName("collapsible");
+for (let i=0;i<coll.length;i++){
+    coll[i].addEventListener("click", function(){
+        this.classList.toggle("active");
+        const content = this.nextElementSibling;
+        content.style.display = (content.style.display === "block") ? "none" : "block";
+    });
+}
+</script>
+
+</body>
+</html>
